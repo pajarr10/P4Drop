@@ -605,10 +605,9 @@ svg { display: block; }
   .ad-g21, .ad-g3 {
     grid-template-columns: minmax(0, 1fr);
   }
-     .ad-g21, .ad-g3 { grid-template-columns: minmax(0, 1fr); }
 }
 
-@media (max-width: 860px) {
+@media (max-width: 1100px) {
   .ad-shell { display: block; }
   .ad-side { position: fixed; left: 0; top: 0; bottom: 0; width: 280px; max-width: 86vw; transform: translateX(-102%); transition: transform .22s ease; box-shadow: 10px 0 0 rgba(0,0,0,.35); }
   body.nav-open .ad-side { transform: none; }
