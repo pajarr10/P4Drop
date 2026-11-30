@@ -1,0 +1,13 @@
+{
+  "name": "p4drop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "P4Drop - File Upload & CDN by Pajar (Supabase)",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "formidable": "^3.5.1",
+    "nanoid": "^3.3.7"
+  }
+}
